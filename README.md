@@ -162,11 +162,13 @@ and can be restored in ContactZapp for 12 months.
 
 ## Scopes
 
-OAuth and API keys use the same scopes. Assistants that sign in with OAuth may ask for these three
-only; `contacts:delete` needs an API key for now:
+OAuth and API keys use the same scopes. Assistants that sign in with OAuth may ask for all four,
+and the consent screen lets you untick any of them before you allow:
 
 - `contacts:read` — find and read contacts, and list events.
 - `contacts:write` — create and change contacts.
+- `contacts:delete` — delete contacts. A deleted contact can be restored in ContactZapp for 12
+  months. No other scope includes it.
 - `sync:trigger` — start a sync.
 
 How to pick scopes is in [Authentication](https://contactz.app/developers/authentication).
